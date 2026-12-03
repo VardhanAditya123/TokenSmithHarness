@@ -1,0 +1,16 @@
+# Core dependencies for TokenSmith BuzzDB benchmark
+pyyaml>=6.0
+requests>=2.31.0
+rank-bm25>=0.2.2
+numpy>=1.24.0
+
+# Langchain ecosystem for ensemble retrieval
+langchain>=1.2.18,<2.0.0
+langchain-core
+langchain-community
+langchain-classic
+langchain-ollama
+langchain-text-splitters
+
+# Vector store backend
+faiss-cpu==1.16.0
